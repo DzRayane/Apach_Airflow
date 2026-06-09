@@ -1,8 +1,8 @@
-# Explication du fonctionnement — TP 2
+# TP 1 — Explication du fonctionnement
 
 ## Vue d'ensemble
 
-Le DAG `tp2_premier_dag` modélise un mini-pipeline **ETL** (Extract, Transform, Load) en 3 étapes séparées, comme demandé dans le TP.
+Le DAG `tp1_premier_dag` modélise un mini-pipeline **ETL** (Extract, Transform, Load) en 3 étapes séparées.
 
 ```
 extraire_donnees  →  transformer_donnees  →  charger_resultat
@@ -24,19 +24,15 @@ extraire_donnees  →  transformer_donnees  →  charger_resultat
 
 ## Dépendances
 
-La ligne suivante dans le code définit explicitement l'ordre d'exécution :
-
 ```python
 tache_extraire >> tache_transformer >> tache_charger
 ```
 
-Airflow n'exécutera `transformer_donnees` qu'après le succès de `extraire_donnees`, et `charger_resultat` qu'après `transformer_donnees`.
-
 ## Concepts Airflow utilisés
 
-| Concept | Utilisation dans ce TP |
-|---------|------------------------|
-| **DAG** | Conteneur du workflow `tp2_premier_dag` |
+| Concept | Utilisation |
+|---------|-------------|
+| **DAG** | Conteneur du workflow `tp1_premier_dag` |
 | **Task** | Chaque étape (extraire, transformer, charger) |
 | **Operator** | `PythonOperator` pour exécuter du code Python |
 | **XCom** | Passage de données entre tâches |
