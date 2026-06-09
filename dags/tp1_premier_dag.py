@@ -1,5 +1,5 @@
 """
-TP 2 — Créer un premier DAG Airflow
+TP 1 — Créer un premier DAG Airflow
 
 Workflow simple en 3 étapes :
   extraire_donnees >> transformer_donnees >> charger_resultat
@@ -41,13 +41,13 @@ default_args = {
 }
 
 with DAG(
-    dag_id="tp2_premier_dag",
+    dag_id="tp1_premier_dag",
     default_args=default_args,
-    description="Premier DAG Airflow — extraction, transformation et chargement",
+    description="TP1 — Premier DAG Airflow (extraction, transformation, chargement)",
     schedule=None,
     start_date=datetime(2025, 1, 1),
     catchup=False,
-    tags=["tp2", "formation"],
+    tags=["tp1", "formation"],
 ) as dag:
 
     tache_extraire = PythonOperator(
