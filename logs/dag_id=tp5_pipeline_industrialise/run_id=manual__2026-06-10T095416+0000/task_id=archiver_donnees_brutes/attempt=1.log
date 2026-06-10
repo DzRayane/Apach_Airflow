@@ -1,0 +1,19 @@
+[2026-06-10T09:54:27.073+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-10T09:54:27.144+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: tp5_pipeline_industrialise.archiver_donnees_brutes manual__2026-06-10T09:54:16+00:00 [queued]>
+[2026-06-10T09:54:27.194+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: tp5_pipeline_industrialise.archiver_donnees_brutes manual__2026-06-10T09:54:16+00:00 [queued]>
+[2026-06-10T09:54:27.204+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2026-06-10T09:54:27.249+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): archiver_donnees_brutes> on 2026-06-10 09:54:16+00:00
+[2026-06-10T09:54:27.270+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'tp5_pipeline_industrialise', 'archiver_donnees_brutes', 'manual__2026-06-10T09:54:16+00:00', '--job-id', '83', '--raw', '--subdir', 'DAGS_FOLDER/tp5_pipeline_industrialise_dag.py', '--cfg-path', '/tmp/tmpo6oprqh1']
+[2026-06-10T09:54:27.277+0000] {standard_task_runner.py:105} INFO - Job 83: Subtask archiver_donnees_brutes
+[2026-06-10T09:54:27.284+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=9012) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-10T09:54:27.287+0000] {standard_task_runner.py:72} INFO - Started process 9013 to run task
+[2026-06-10T09:54:27.416+0000] {task_command.py:467} INFO - Running <TaskInstance: tp5_pipeline_industrialise.archiver_donnees_brutes manual__2026-06-10T09:54:16+00:00 [running]> on host f20f70459a9e
+[2026-06-10T09:54:27.607+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='lyesatb' AIRFLOW_CTX_DAG_ID='tp5_pipeline_industrialise' AIRFLOW_CTX_TASK_ID='archiver_donnees_brutes' AIRFLOW_CTX_EXECUTION_DATE='2026-06-10T09:54:16+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-10T09:54:16+00:00'
+[2026-06-10T09:54:27.609+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-06-10T09:54:27.664+0000] {logging_mixin.py:190} INFO - [TP5][INFO] Archive créée | {"chemin": "/opt/***/livrables/tp5/archives/manual__2026-06-10T09_54_16+00_00/donnees_brutes.json"}
+[2026-06-10T09:54:27.665+0000] {python.py:240} INFO - Done. Returned value was: /opt/***/livrables/tp5/archives/manual__2026-06-10T09_54_16+00_00/donnees_brutes.json
+[2026-06-10T09:54:27.710+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-06-10T09:54:27.712+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=tp5_pipeline_industrialise, task_id=archiver_donnees_brutes, run_id=manual__2026-06-10T09:54:16+00:00, execution_date=20260610T095416, start_date=20260610T095427, end_date=20260610T095427
+[2026-06-10T09:54:27.751+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-10T09:54:27.804+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-10T09:54:27.810+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

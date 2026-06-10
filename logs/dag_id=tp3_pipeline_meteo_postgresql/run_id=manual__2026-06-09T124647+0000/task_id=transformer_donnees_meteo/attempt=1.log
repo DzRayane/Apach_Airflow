@@ -1,0 +1,21 @@
+[2026-06-09T12:48:15.229+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-09T12:48:15.248+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: tp3_pipeline_meteo_postgresql.transformer_donnees_meteo manual__2026-06-09T12:46:47+00:00 [queued]>
+[2026-06-09T12:48:15.257+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: tp3_pipeline_meteo_postgresql.transformer_donnees_meteo manual__2026-06-09T12:46:47+00:00 [queued]>
+[2026-06-09T12:48:15.259+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-06-09T12:48:15.274+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): transformer_donnees_meteo> on 2026-06-09 12:46:47+00:00
+[2026-06-09T12:48:15.283+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'tp3_pipeline_meteo_postgresql', 'transformer_donnees_meteo', 'manual__2026-06-09T12:46:47+00:00', '--job-id', '27', '--raw', '--subdir', 'DAGS_FOLDER/tp3_pipeline_meteo_postgresql_dag.py', '--cfg-path', '/tmp/tmp6dvak130']
+[2026-06-09T12:48:15.286+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=7634) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-09T12:48:15.286+0000] {standard_task_runner.py:105} INFO - Job 27: Subtask transformer_donnees_meteo
+[2026-06-09T12:48:15.286+0000] {standard_task_runner.py:72} INFO - Started process 7635 to run task
+[2026-06-09T12:48:15.547+0000] {task_command.py:467} INFO - Running <TaskInstance: tp3_pipeline_meteo_postgresql.transformer_donnees_meteo manual__2026-06-09T12:46:47+00:00 [running]> on host de982967923e
+[2026-06-09T12:48:15.629+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='lyesatb' AIRFLOW_CTX_DAG_ID='tp3_pipeline_meteo_postgresql' AIRFLOW_CTX_TASK_ID='transformer_donnees_meteo' AIRFLOW_CTX_EXECUTION_DATE='2026-06-09T12:46:47+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-09T12:46:47+00:00'
+[2026-06-09T12:48:15.630+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-06-09T12:48:15.657+0000] {logging_mixin.py:190} INFO -   Paris : 18.7°C
+[2026-06-09T12:48:15.658+0000] {logging_mixin.py:190} INFO -   Lyon : 20.9°C
+[2026-06-09T12:48:15.659+0000] {logging_mixin.py:190} INFO -   Marseille : 22.6°C
+[2026-06-09T12:48:15.659+0000] {python.py:240} INFO - Done. Returned value was: [{'ville': 'Paris', 'latitude': 48.86, 'longitude': 2.35, 'date_releve': '2026-06-09T14:45', 'temperature_celsius': 18.7, 'humidite_pct': 41, 'vitesse_vent_kmh': 15.7, 'code_meteo': 2, 'source_api': 'open-meteo', 'date_ingestion': '2026-06-09T12:48:15.657532+00:00'}, {'ville': 'Lyon', 'latitude': 45.76, 'longitude': 4.84, 'date_releve': '2026-06-09T14:45', 'temperature_celsius': 20.9, 'humidite_pct': 48, 'vitesse_vent_kmh': 11.8, 'code_meteo': 3, 'source_api': 'open-meteo', 'date_ingestion': '2026-06-09T12:48:15.657532+00:00'}, {'ville': 'Marseille', 'latitude': 43.3, 'longitude': 5.37, 'date_releve': '2026-06-09T14:45', 'temperature_celsius': 22.6, 'humidite_pct': 61, 'vitesse_vent_kmh': 29.6, 'code_meteo': 0, 'source_api': 'open-meteo', 'date_ingestion': '2026-06-09T12:48:15.657532+00:00'}]
+[2026-06-09T12:48:15.687+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-06-09T12:48:15.688+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=tp3_pipeline_meteo_postgresql, task_id=transformer_donnees_meteo, run_id=manual__2026-06-09T12:46:47+00:00, execution_date=20260609T124647, start_date=20260609T124815, end_date=20260609T124815
+[2026-06-09T12:48:15.746+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-09T12:48:15.775+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-09T12:48:15.780+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,20 @@
+[2026-06-09T08:46:58.742+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-09T08:46:58.792+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: tp1_premier_dag.charger_resultat manual__2026-06-09T08:46:45.943857+00:00 [queued]>
+[2026-06-09T08:46:58.828+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: tp1_premier_dag.charger_resultat manual__2026-06-09T08:46:45.943857+00:00 [queued]>
+[2026-06-09T08:46:58.830+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-06-09T08:46:58.868+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): charger_resultat> on 2026-06-09 08:46:45.943857+00:00
+[2026-06-09T08:46:58.942+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=6121) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-09T08:46:58.946+0000] {standard_task_runner.py:72} INFO - Started process 6122 to run task
+[2026-06-09T08:46:58.948+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'tp1_premier_dag', 'charger_resultat', 'manual__2026-06-09T08:46:45.943857+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/tp1_premier_dag.py', '--cfg-path', '/tmp/tmpcya7zwkh']
+[2026-06-09T08:46:58.954+0000] {standard_task_runner.py:105} INFO - Job 15: Subtask charger_resultat
+[2026-06-09T08:46:59.156+0000] {task_command.py:467} INFO - Running <TaskInstance: tp1_premier_dag.charger_resultat manual__2026-06-09T08:46:45.943857+00:00 [running]> on host de982967923e
+[2026-06-09T08:46:59.434+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='lyesatb' AIRFLOW_CTX_DAG_ID='tp1_premier_dag' AIRFLOW_CTX_TASK_ID='charger_resultat' AIRFLOW_CTX_EXECUTION_DATE='2026-06-09T08:46:45.943857+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-09T08:46:45.943857+00:00'
+[2026-06-09T08:46:59.439+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-06-09T08:46:59.543+0000] {logging_mixin.py:190} INFO - Résultat chargé avec succès : ['ALICE', 'BOB', 'CHARLIE']
+[2026-06-09T08:46:59.545+0000] {logging_mixin.py:190} INFO - Pipeline terminé.
+[2026-06-09T08:46:59.547+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-06-09T08:46:59.583+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-06-09T08:46:59.585+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=tp1_premier_dag, task_id=charger_resultat, run_id=manual__2026-06-09T08:46:45.943857+00:00, execution_date=20260609T084645, start_date=20260609T084658, end_date=20260609T084659
+[2026-06-09T08:46:59.652+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-09T08:46:59.755+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-09T08:46:59.774+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

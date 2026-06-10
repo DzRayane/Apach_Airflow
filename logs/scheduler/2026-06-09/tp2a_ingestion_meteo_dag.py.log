@@ -1,0 +1,99 @@
+[2026-06-09T08:12:43.249+0000] {processor.py:186} INFO - Started process (PID=5098) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:12:43.250+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:12:43.253+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:12:43.252+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:12:43.321+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:12:43.305+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/tp2a_ingestion_meteo_dag.py", line 21, in <module>
+    from meteo.api_client import recuperer_meteo_villes
+ModuleNotFoundError: No module named 'meteo'
+[2026-06-09T08:12:43.322+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:12:43.378+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.134 seconds
+[2026-06-09T08:17:43.915+0000] {processor.py:186} INFO - Started process (PID=5214) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:17:43.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:17:43.924+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:43.923+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:17:44.211+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:17:46.311+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.303+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.360+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.359+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.391+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.390+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.423+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.422+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.453+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.452+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.485+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.484+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.512+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.512+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:tp2a_ingestion_meteo
+[2026-06-09T08:17:46.517+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:17:46.650+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.649+0000] {dag.py:3262} INFO - Creating ORM DAG for tp2a_ingestion_meteo
+[2026-06-09T08:17:46.659+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:17:46.658+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:17:46.837+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 2.941 seconds
+[2026-06-09T08:18:17.550+0000] {processor.py:186} INFO - Started process (PID=5230) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:17.552+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:18:17.555+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:17.554+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:17.679+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:17.768+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:17.767+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:18:17.805+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:17.805+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:18:17.872+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.339 seconds
+[2026-06-09T08:18:48.267+0000] {processor.py:186} INFO - Started process (PID=5246) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:48.268+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:18:48.269+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:48.269+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:48.326+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:18:48.356+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:48.356+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:18:48.376+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:18:48.376+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:18:48.417+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.156 seconds
+[2026-06-09T08:19:18.601+0000] {processor.py:186} INFO - Started process (PID=5262) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:18.603+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:19:18.605+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:18.605+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:18.662+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:18.700+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:18.700+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:19:18.721+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:18.721+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:19:18.752+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.159 seconds
+[2026-06-09T08:19:49.141+0000] {processor.py:186} INFO - Started process (PID=5278) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:49.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:19:49.143+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:49.143+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:49.192+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:19:49.232+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:49.232+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:19:49.252+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:19:49.252+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:19:49.279+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.144 seconds
+[2026-06-09T08:20:19.608+0000] {processor.py:186} INFO - Started process (PID=5294) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:19.609+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:20:19.611+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:19.610+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:19.655+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:19.694+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:19.694+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:20:19.712+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:19.712+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:20:19.747+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.147 seconds
+[2026-06-09T08:20:50.037+0000] {processor.py:186} INFO - Started process (PID=5310) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:50.038+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:20:50.039+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:50.039+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:50.088+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:20:50.117+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:50.117+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:20:50.132+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:20:50.132+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:20:50.156+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.125 seconds
+[2026-06-09T08:21:20.526+0000] {processor.py:186} INFO - Started process (PID=5326) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:20.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:21:20.536+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:20.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:20.661+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:20.727+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:20.727+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:21:20.758+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:20.758+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:21:20.795+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.278 seconds
+[2026-06-09T08:21:51.562+0000] {processor.py:186} INFO - Started process (PID=5342) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:51.566+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:21:51.572+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:51.570+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:51.848+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:21:52.009+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:52.002+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:21:52.133+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:21:52.132+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:21:52.260+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.732 seconds
+[2026-06-09T08:22:23.060+0000] {processor.py:186} INFO - Started process (PID=5358) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:23.062+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:22:23.063+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:23.063+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:23.139+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:23.177+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:23.176+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:22:23.201+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:23.200+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:22:23.234+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.182 seconds
+[2026-06-09T08:22:53.651+0000] {processor.py:186} INFO - Started process (PID=5384) to work on /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:53.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/tp2a_ingestion_meteo_dag.py for tasks to queue
+[2026-06-09T08:22:53.674+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:53.663+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:53.929+0000] {processor.py:925} INFO - DAG(s) 'tp2a_ingestion_meteo' retrieved from /opt/airflow/dags/tp2a_ingestion_meteo_dag.py
+[2026-06-09T08:22:53.980+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:53.979+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-09T08:22:54.031+0000] {logging_mixin.py:190} INFO - [2026-06-09T08:22:54.031+0000] {dag.py:4180} INFO - Setting next_dagrun for tp2a_ingestion_meteo to None, run_after=None
+[2026-06-09T08:22:54.131+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/tp2a_ingestion_meteo_dag.py took 0.495 seconds

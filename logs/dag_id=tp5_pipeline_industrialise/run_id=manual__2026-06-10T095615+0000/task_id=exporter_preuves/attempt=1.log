@@ -1,0 +1,19 @@
+[2026-06-10T09:56:45.775+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-10T09:56:45.839+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: tp5_pipeline_industrialise.exporter_preuves manual__2026-06-10T09:56:15+00:00 [queued]>
+[2026-06-10T09:56:45.889+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: tp5_pipeline_industrialise.exporter_preuves manual__2026-06-10T09:56:15+00:00 [queued]>
+[2026-06-10T09:56:45.893+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2026-06-10T09:56:45.949+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): exporter_preuves> on 2026-06-10 09:56:15+00:00
+[2026-06-10T09:56:45.980+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'tp5_pipeline_industrialise', 'exporter_preuves', 'manual__2026-06-10T09:56:15+00:00', '--job-id', '97', '--raw', '--subdir', 'DAGS_FOLDER/tp5_pipeline_industrialise_dag.py', '--cfg-path', '/tmp/tmpshcxxn_h']
+[2026-06-10T09:56:45.986+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=9181) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-10T09:56:45.989+0000] {standard_task_runner.py:105} INFO - Job 97: Subtask exporter_preuves
+[2026-06-10T09:56:45.990+0000] {standard_task_runner.py:72} INFO - Started process 9182 to run task
+[2026-06-10T09:56:46.222+0000] {task_command.py:467} INFO - Running <TaskInstance: tp5_pipeline_industrialise.exporter_preuves manual__2026-06-10T09:56:15+00:00 [running]> on host f20f70459a9e
+[2026-06-10T09:56:46.496+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='lyesatb' AIRFLOW_CTX_DAG_ID='tp5_pipeline_industrialise' AIRFLOW_CTX_TASK_ID='exporter_preuves' AIRFLOW_CTX_EXECUTION_DATE='2026-06-10T09:56:15+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-10T09:56:15+00:00'
+[2026-06-10T09:56:46.498+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-06-10T09:56:46.604+0000] {logging_mixin.py:190} INFO - [TP5][INFO] Preuve exportée | {"chemin": "/opt/***/livrables/tp5/preuves/preuve_anomalie_manual__2026-06-10T09_56_15+00_00.json"}
+[2026-06-10T09:56:46.606+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-06-10T09:56:46.634+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-06-10T09:56:46.635+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=tp5_pipeline_industrialise, task_id=exporter_preuves, run_id=manual__2026-06-10T09:56:15+00:00, execution_date=20260610T095615, start_date=20260610T095645, end_date=20260610T095646
+[2026-06-10T09:56:46.705+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-10T09:56:46.776+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-10T09:56:46.785+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
